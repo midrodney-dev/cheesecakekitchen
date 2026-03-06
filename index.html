@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cheesecake Kitchen | Handcrafted Cheesecakes</title>
+    <meta name="description"
+        content="Indulge in our handcrafted cheesecakes made from scratch with the finest ingredients. Order online or visit our kitchen.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Nunito+Sans:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-the">The</span>
+            <span class="logo-main">Cheesecake</span>
+            <span class="logo-kitchen">Kitchen</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#flavors">Flavors</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#order">Order</a></li>
+        </ul>
+        <button class="btn-primary" id="order-nav-btn">Order Now</button>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="brushstroke-bg"></div>
+        <div class="hero-content">
+            <p class="tagline">— Handcrafted with Love —</p>
+            <h1 class="hero-title">Life is Short, <br>Eat the <span class="highlight">Cheesecake</span></h1>
+            <p class="hero-subtitle">Every slice is made from scratch using only premium cream cheese, real vanilla, and
+                fresh seasonal fruits. No shortcuts, ever.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary btn-large" id="explore-btn">See Our Flavors</button>
+                <button class="btn-secondary btn-large">Our Story</button>
+            </div>
+        </div>
+        <div class="hero-image-wrapper">
+            <div class="glass-pill floating" id="pill-1">
+                <span>🍓</span> Fresh Berries
+            </div>
+            <div class="hero-image-frame">
+                <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Beautiful strawberry cheesecake" class="hero-img">
+            </div>
+            <div class="glass-pill floating-delayed" id="pill-2">
+                Made Fresh Daily 🎀
+            </div>
+        </div>
+    </header>
+
+    <section class="features-strip">
+        <div class="feature">
+            <span class="feature-icon">🧀</span>
+            <div>
+                <h4>Real Cream Cheese</h4>
+                <p>No shortcuts, no substitutes</p>
+            </div>
+        </div>
+        <div class="feature">
+            <span class="feature-icon">🍓</span>
+            <div>
+                <h4>Fresh Toppings</h4>
+                <p>Seasonal fruits & compotes</p>
+            </div>
+        </div>
+        <div class="feature">
+            <span class="feature-icon">🎂</span>
+            <div>
+                <h4>Custom Sizes</h4>
+                <p>6", 8", 10" & sheet cakes</p>
+            </div>
+        </div>
+        <div class="feature">
+            <span class="feature-icon">🚗</span>
+            <div>
+                <h4>Local Delivery</h4>
+                <p>Same-day within 20 miles</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="flavors" class="flavors-section">
+        <div class="section-header">
+            <p class="section-tag">— Our Menu —</p>
+            <h2>Signature Cheesecakes</h2>
+            <p class="section-desc">Each one is baked low and slow for the creamiest, dreamiest texture.</p>
+        </div>
+
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="https://images.unsplash.com/photo-1524351199432-2e786b198e38?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Classic New York Cheesecake">
+                    <div class="card-badge">Classic</div>
+                </div>
+                <div class="product-info">
+                    <h3>New York Classic</h3>
+                    <p>Dense, rich, and unbelievably creamy. The OG cheesecake with a buttery graham cracker crust.</p>
+                    <div class="product-bottom">
+                        <span class="price">$38</span>
+                        <button class="btn-small add-to-cart">Order Slice — $6</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="https://images.unsplash.com/photo-1567171466295-4afa63d45416?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Strawberry Cheesecake">
+                    <div class="card-badge bestseller">Best Seller</div>
+                </div>
+                <div class="product-info">
+                    <h3>Strawberry Dream</h3>
+                    <p>Our classic base topped with a luscious layer of fresh strawberry compote and whole berries.</p>
+                    <div class="product-bottom">
+                        <span class="price">$42</span>
+                        <button class="btn-small add-to-cart">Order Slice — $7</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="https://images.unsplash.com/photo-1578775887804-699de7086ff9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Blueberry Cheesecake">
+                </div>
+                <div class="product-info">
+                    <h3>Blueberry Bliss</h3>
+                    <p>Bursting with wild blueberry swirl throughout the filling and finished with a blueberry glaze.
+                    </p>
+                    <div class="product-bottom">
+                        <span class="price">$42</span>
+                        <button class="btn-small add-to-cart">Order Slice — $7</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="https://images.unsplash.com/photo-1508737027454-e6454ef45afd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Chocolate Cheesecake">
+                </div>
+                <div class="product-info">
+                    <h3>Triple Chocolate</h3>
+                    <p>Chocolate cookie crust, Belgian chocolate filling, and a dark chocolate ganache drizzle on top.
+                    </p>
+                    <div class="product-bottom">
+                        <span class="price">$44</span>
+                        <button class="btn-small add-to-cart">Order Slice — $7</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="https://images.unsplash.com/photo-1599785209796-786432b228bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Salted Caramel Cheesecake">
+                </div>
+                <div class="product-info">
+                    <h3>Salted Caramel</h3>
+                    <p>Silky caramel ribbons swirled through our creamy filling, finished with sea salt flakes and
+                        caramel drizzle.</p>
+                    <div class="product-bottom">
+                        <span class="price">$44</span>
+                        <button class="btn-small add-to-cart">Order Slice — $7</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="https://images.unsplash.com/photo-1464305795204-6f5bbf238e5d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Raspberry Swirl Cheesecake">
+                </div>
+                <div class="product-info">
+                    <h3>Raspberry Swirl</h3>
+                    <p>Tangy raspberry preserves swirled through velvety cheesecake with a delicate shortbread crust.
+                    </p>
+                    <div class="product-bottom">
+                        <span class="price">$42</span>
+                        <button class="btn-small add-to-cart">Order Slice — $7</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1556217477-d325251ece38?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Baker working in kitchen">
+        </div>
+        <div class="about-content">
+            <p class="section-tag">— Our Story —</p>
+            <h2>From Our Kitchen <br>to Your <span class="highlight">Table</span></h2>
+            <p>The Cheesecake Kitchen was born out of a grandmother's secret recipe and an obsession with creating the
+                perfect slice. We started in a small home kitchen and grew, one cheesecake at a time, into the
+                neighborhood's favorite dessert destination.</p>
+            <p>Every cheesecake is baked low and slow in small batches — never mass-produced, never frozen. We believe
+                dessert should be an experience, not just an afterthought.</p>
+            <button class="btn-primary btn-large">Read the Full Story</button>
+        </div>
+    </section>
+
+    <section id="order" class="cta-banner">
+        <div class="brushstroke-cta"></div>
+        <div class="banner-content">
+            <p class="section-tag" style="color: rgba(255,255,255,0.8);">— Ready to Indulge? —</p>
+            <h2>Order Your Cheesecake Today</h2>
+            <p>We offer whole cakes, individual slices, and custom orders for weddings, birthdays, and events.</p>
+            <div class="banner-buttons">
+                <button class="btn-primary btn-large btn-white">Order for Pickup</button>
+                <button class="btn-primary btn-large btn-outline-white">Request Custom Cake</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="logo-the">The</span>
+                    <span class="logo-main">Cheesecake</span>
+                    <span class="logo-kitchen">Kitchen</span>
+                </div>
+                <p>Handcrafted cheesecakes baked with love, one slice at a time.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Visit Us</h4>
+                <p>📍 88 Berry Lane, Sweetville</p>
+                <p>🕐 Tue–Sun: 10 AM – 7 PM</p>
+                <p>📞 (555) 867-CAKE</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#">Full Menu</a>
+                <a href="#">Catering</a>
+                <a href="#">Gift Cards</a>
+                <a href="#">FAQ</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Cheesecake Kitchen. Every slice tells a story. 🍰</p>
+        </div>
+    </footer>
+
+    <div class="toast-notification" id="cart-toast">Added to your order! 🍰</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
